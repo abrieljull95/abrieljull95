@@ -1,4 +1,8 @@
-## Recent Computer Information Systems graduate (GPA: 3.74, magna cum laude) with a background in software programming, IT, and coordinating large events. Looking for an entry-level software development or cloud engineering role where I can apply my coursework, project experience, and problem-solving skills while continuing to learn.
+## Hello!
+
+abrieljull95@gmail.com | www.linkedin.com/in/abriel-jull | https://abrieljull95.wixsite.com/my-site
+
+I'm a recent Computer Information Systems graduate (GPA: 3.74, magna cum laude) with a background in software programming, IT, and coordinating large events. Looking for an entry-level software development or cloud engineering role where I can apply my coursework, project experience, and problem-solving skills while continuing to learn.
 
 DeVry University | Remote | GPA: 3.74	
   •	Bachelor of Applied Science in Computer Information Systems (Software Programming) 	June 2026 | magna cum laude
